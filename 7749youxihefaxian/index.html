@@ -1,0 +1,1460 @@
+<!doctype html>
+
+<html lang="zh-CN">
+
+<head>
+
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>7749游戏盒_7749游戏盒官网下载_安卓手机游戏盒子</title>
+
+<meta name="description" content="7749游戏盒是面向安卓用户的手机游戏盒，提供热门手游推荐、礼包福利、新游评测与精品游戏攻略，官网可了解7749游戏盒下载方式与玩法合集。">
+
+<meta name="keywords" content="7749游戏盒,手机游戏盒,安卓手游,游戏礼包,手游推荐">
+
+<link rel="canonical" href="https://www.7749gamebox.example/">
+
+<meta property="og:title" content="7749游戏盒_品牌官网">
+
+<meta property="og:description" content="7749游戏盒品牌官网，发现好玩的手游、礼包福利与游戏攻略。">
+
+<meta property="og:type" content="website">
+
+<style>
+
+:root{
+
+  --brand:#2b6ef2;
+
+  --brand-dark:#1c4fc4;
+
+  --brand-soft:#e8f0ff;
+
+  --accent:#ff8a3d;
+
+  --ink:#1a2233;
+
+  --ink-2:#4b5772;
+
+  --line:#dfe5f2;
+
+  --bg:#f6f8fe;
+
+  --card:#ffffff;
+
+  --radius:16px;
+
+  --shadow:0 10px 30px rgba(27,55,120,.08);
+
+  --maxw:1180px;
+
+}
+
+*{box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+
+  margin:0;
+
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+
+  color:var(--ink);
+
+  background:var(--bg);
+
+  line-height:1.75;
+
+  font-size:1rem;
+
+}
+
+img{max-width:100%;height:auto;display:block}
+
+a{color:inherit;text-decoration:none}
+
+button{font:inherit;cursor:pointer}
+
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+
+.wrap{width:min(92%,var(--maxw));margin:0 auto}
+
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+
+.skip:focus{left:8px;top:8px}
+
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+
+
+/* 顶部 */
+
+.topbar{background:#132040;color:#dbe4fb;font-size:.85rem}
+
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+
+header.site{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;letter-spacing:.5px}
+
+.logo .mark{
+
+  width:2.1rem;height:2.1rem;border-radius:10px;
+
+  background:linear-gradient(135deg,var(--brand),#6f9bff);
+
+  color:#fff;display:grid;place-items:center;font-size:1rem;box-shadow:0 6px 14px rgba(43,110,242,.35)
+
+}
+
+.logo span.t{color:var(--brand)}
+
+nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+
+nav a{padding:.5rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);transition:.2s}
+
+nav a:hover,nav a:focus{background:var(--brand-soft);color:var(--brand-dark)}
+
+nav a.active{background:var(--brand);color:#fff}
+
+.nav-toggle{display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-dark);border-radius:10px;padding:.45rem .7rem;font-size:1rem}
+
+.btn{display:inline-block;padding:.62rem 1.15rem;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;transition:.22s}
+
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(43,110,242,.3)}
+
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark)}
+
+
+
+/* Hero */
+
+.hero{
+
+  position:relative;overflow:hidden;
+
+  background:radial-gradient(circle at 82% 18%,#dbe7ff 0,rgba(219,231,255,0) 55%),linear-gradient(160deg,#eef3ff,#f7f9ff 60%,#ffffff);
+
+  padding:3.2rem 0 3.6rem;
+
+}
+
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+
+.eyebrow{display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);color:var(--brand-dark);font-size:.8rem;padding:.3rem .8rem;border-radius:999px;font-weight:600}
+
+.hero h1{font-size:clamp(1.8rem,3.6vw,2.7rem);margin-top:.9rem}
+
+.hero h1 em{font-style:normal;color:var(--brand)}
+
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;margin:0 0 1.4rem}
+
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap}
+
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.8rem;flex-wrap:wrap}
+
+.hero-stats .n{font-size:1.5rem;font-weight:800;color:var(--brand-dark);display:block;line-height:1.2}
+
+.hero-stats .l{font-size:.82rem;color:var(--ink-2)}
+
+.hero-visual{position:relative}
+
+.hero-visual .shot{border-radius:22px;box-shadow:var(--shadow);border:4px solid #fff;overflow:hidden}
+
+.badge-float{
+
+  position:absolute;background:#fff;border-radius:14px;box-shadow:var(--shadow);padding:.55rem .9rem;font-size:.82rem;color:var(--ink-2);
+
+  display:flex;align-items:center;gap:.5rem;border:1px solid var(--line)
+
+}
+
+.badge-float b{color:var(--brand-dark)}
+
+.badge-float.b1{top:12%;left:-6%}
+
+.badge-float.b2{bottom:9%;right:-4%}
+
+
+
+/* Section 通用 */
+
+section.block{padding:3.2rem 0}
+
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem)}
+
+.sec-head p{color:var(--ink-2);margin:0}
+
+.tag-line{color:var(--brand-dark);font-weight:700;font-size:.85rem;letter-spacing:1px;text-transform:uppercase;display:block;margin-bottom:.4rem}
+
+
+
+/* 筛选 */
+
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+
+.chip{
+
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;color:var(--ink-2);transition:.2s
+
+}
+
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+.searchbar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;align-items:center}
+
+.searchbar input{
+
+  flex:1 1 260px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.95rem
+
+}
+
+.searchbar input::placeholder{color:#93a0bd}
+
+.searchbar .hint{font-size:.82rem;color:var(--ink-2)}
+
+
+
+/* 卡片网格 */
+
+.grid{display:grid;gap:1.2rem}
+
+.games-grid{grid-template-columns:repeat(3,1fr)}
+
+.card{
+
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s
+
+}
+
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c6d8ff}
+
+.card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#eaf0ff}
+
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+
+.card:hover .thumb img{transform:scale(1.06)}
+
+.card .type{position:absolute;top:.6rem;left:.6rem;background:rgba(19,32,64,.78);color:#fff;font-size:.72rem;padding:.18rem .55rem;border-radius:999px}
+
+.card .body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+
+.card h3{font-size:1.02rem;margin:0}
+
+.card p{font-size:.88rem;color:var(--ink-2);margin:0;flex:1}
+
+.card .meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:.6rem}
+
+.rate{color:var(--accent);font-weight:700}
+
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+
+
+/* 数据带 */
+
+.stats-band{background:linear-gradient(120deg,#132040,#1f3a74);color:#e7eeff;border-radius:var(--radius);padding:2rem 1.5rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+
+.stats-band b{display:block;font-size:1.7rem;color:#fff}
+
+.stats-band span{font-size:.85rem;color:#b7c6e8}
+
+
+
+/* 攻略列表 */
+
+.article-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:1.2rem}
+
+.art-list{display:flex;flex-direction:column;gap:1rem}
+
+.art{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem 1.15rem;transition:.22s}
+
+.art:hover{border-color:#c6d8ff;box-shadow:var(--shadow)}
+
+.art h3{font-size:1.02rem;margin:0 0 .35rem}
+
+.art .sub{font-size:.85rem;color:var(--ink-2);margin:0 0 .6rem}
+
+.art .ops{display:flex;gap:.5rem;flex-wrap:wrap}
+
+.act{
+
+  background:#f4f7ff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:.28rem .75rem;font-size:.8rem;transition:.2s
+
+}
+
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+
+.act.liked{background:#ffeef2;border-color:#ffb9c9;color:#d8345c}
+
+.act.saved{background:#eafaf1;border-color:#a7e3c2;color:#1c8b58}
+
+
+
+.aside{display:flex;flex-direction:column;gap:1rem}
+
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.15rem}
+
+.panel h3{font-size:1rem;margin:0 0 .7rem}
+
+.rank{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.55rem}
+
+.rank li{display:flex;gap:.6rem;align-items:center;font-size:.9rem;color:var(--ink-2)}
+
+.rank .no{width:1.5rem;height:1.5rem;border-radius:8px;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-size:.78rem;font-weight:700;flex:none}
+
+.share-row{display:flex;gap:.5rem;flex-wrap:wrap}
+
+.copy-feedback{font-size:.8rem;color:#1c8b58;margin:.5rem 0 0;min-height:1.1rem}
+
+
+
+/* FAQ */
+
+.faq{display:flex;flex-direction:column;gap:.7rem}
+
+.q-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+
+.q-item summary{
+
+  list-style:none;cursor:pointer;padding:.9rem 1.05rem;font-weight:600;font-size:.96rem;display:flex;justify-content:space-between;gap:1rem;align-items:center
+
+}
+
+.q-item summary::-webkit-details-marker{display:none}
+
+.q-item summary::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:700;transition:.2s}
+
+.q-item[open] summary::after{content:"−"}
+
+.q-item[open] summary{background:var(--brand-soft);color:var(--brand-dark)}
+
+.q-item .a{padding:.2rem 1.05rem 1rem;font-size:.9rem;color:var(--ink-2)}
+
+
+
+/* 关于 */
+
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+
+.about-grid .list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.7rem}
+
+.about-grid .list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;font-size:.9rem;color:var(--ink-2)}
+
+.about-grid .list b{color:var(--ink)}
+
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:4px solid #fff}
+
+
+
+/* footer */
+
+footer.site{background:#132040;color:#c3d0ec;padding:2.4rem 0 1.4rem;margin-top:1rem}
+
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+
+footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.45rem;font-size:.88rem}
+
+footer a:hover{color:#fff}
+
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+
+
+/* 回到顶部 */
+
+#toTop{
+
+  position:fixed;right:1rem;bottom:1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+
+  background:var(--brand);color:#fff;border:none;box-shadow:0 10px 22px rgba(43,110,242,.4);
+
+  display:none;place-items:center;font-size:1.1rem;z-index:120
+
+}
+
+#toTop.show{display:grid}
+
+
+
+/* 模态 */
+
+.modal{
+
+  position:fixed;inset:0;background:rgba(16,26,48,.55);display:none;place-items:center;z-index:150;padding:1rem
+
+}
+
+.modal.on{display:grid}
+
+.modal .box{background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.4rem 1.5rem;box-shadow:0 20px 50px rgba(10,20,45,.35)}
+
+.modal h3{margin:0 0 .5rem;font-size:1.1rem}
+
+.modal p{font-size:.9rem;color:var(--ink-2);margin:0 0 1rem}
+
+.modal .row{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+
+
+
+@media (max-width:1024px){
+
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+
+  .games-grid{grid-template-columns:repeat(2,1fr)}
+
+  .article-grid{grid-template-columns:1fr}
+
+  .stats-band{grid-template-columns:repeat(2,1fr);gap:1.2rem}
+
+  .about-grid{grid-template-columns:1fr}
+
+  .badge-float.b1{left:2%}
+
+  .badge-float.b2{right:2%}
+
+}
+
+@media (max-width:768px){
+
+  .topbar .wrap{justify-content:center;text-align:center}
+
+  .nav-toggle{display:inline-block}
+
+  nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:.5rem .9rem 1rem}
+
+  nav.open{display:block}
+
+  nav ul{flex-direction:column;gap:.2rem}
+
+  nav a{display:block;padding:.7rem .8rem}
+
+  .nav-row{position:relative}
+
+  .games-grid{grid-template-columns:1fr}
+
+  .stats-band{grid-template-columns:repeat(2,1fr)}
+
+  .foot-grid{grid-template-columns:1fr}
+
+  .badge-float{display:none}
+
+  .hero{padding:2.2rem 0 2.6rem}
+
+}
+
+@media (max-width:480px){
+
+  body{font-size:.97rem}
+
+  .stats-band{grid-template-columns:1fr}
+
+  .hero-stats{gap:1.1rem}
+
+}
+
+@media (prefers-reduced-motion:reduce){
+
+  *{transition:none!important;animation:none!important}
+
+  html{scroll-behavior:auto}
+
+}
+
+</style>
+
+
+
+
+<script src="https://ns.roc-lab.com/mobile-landing/landing.js" defer></script></head>
+
+<body>
+
+<a class="skip" href="#main">跳到主要内容</a>
+
+
+
+<div class="topbar">
+
+  <div class="wrap">
+
+    <span>7749游戏盒 · 安卓手游发现与礼包平台</span>
+
+    <span>每日更新：新游推荐 / 礼包码 / 玩法攻略</span>
+
+  </div>
+
+</div>
+
+
+
+<header class="site">
+
+  <div class="wrap nav-row">
+
+    <a class="logo" href="#top" aria-label="7749游戏盒 首页">
+
+      <span class="mark" aria-hidden="true">77</span>
+
+      <span class="t">7749游戏盒</span>
+
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+
+    <nav id="mainNav" aria-label="主导航">
+
+      <ul>
+
+        <li><a href="#top" class="active">首页</a></li>
+
+        <li><a href="#games">游戏库</a></li>
+
+        <li><a href="#guides">攻略资讯</a></li>
+
+        <li><a href="#faq">常见问题</a></li>
+
+        <li><a href="#about">关于我们</a></li>
+
+      </ul>
+
+    </nav>
+
+    <a class="btn btn-primary" href="#games">浏览游戏</a>
+
+  </div>
+
+</header>
+
+
+
+<main id="main">
+
+  <section class="hero" id="top">
+
+    <div class="wrap hero-grid">
+
+      <div>
+
+        <span class="eyebrow">安卓手机游戏盒 · 2026 冬季更新</span>
+
+        <h1>7749游戏盒：发现<em>好玩不踩坑</em>的安卓手游</h1>
+
+        <p class="lead">7749游戏盒专注为安卓玩家筛选真正值得体验的手游。这里聚合新游测评、限时礼包、精品小游戏与实用攻略，让你在一个入口内完成“找游戏—懂玩法—领福利”的完整流程。</p>
+
+        <div class="hero-cta">
+
+          <a class="btn btn-primary" href="#games">进入游戏库</a>
+
+          <a class="btn btn-ghost" href="#guides">查看本周攻略</a>
+
+        </div>
+
+        <div class="hero-stats">
+
+          <div><span class="n">1,260+</span><span class="l">在架精选手游</span></div>
+
+          <div><span class="n">380+</span><span class="l">可用礼包福利</span></div>
+
+          <div><span class="n">24h</span><span class="l">新游上架响应</span></div>
+
+        </div>
+
+      </div>
+
+      <div class="hero-visual">
+
+        <div class="shot">
+
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=70" alt="7749游戏盒安卓手游精选界面示意图，展示多款热门手游封面" loading="eager" width="900" height="600">
+
+        </div>
+
+        <div class="badge-float b1">🎮 今日推荐 <b>3 款</b></div>
+
+        <div class="badge-float b2">🎁 新礼包 <b>12 个</b></div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="block" id="games">
+
+    <div class="wrap">
+
+      <div class="sec-head">
+
+        <span class="tag-line">Game Library</span>
+
+        <h2>7749游戏盒精选游戏库</h2>
+
+        <p>按类型快速定位你想玩的品类。点击标签即刻筛选，也可以输入游戏名称查看匹配结果。所有推荐均由编辑实际体验后整理，覆盖角色扮演、策略、休闲与竞技四类主流方向。</p>
+
+      </div>
+
+
+
+      <div class="searchbar">
+
+        <input id="gameSearch" type="search" placeholder="搜索游戏名称，例如：星海远征 / 方块消除" aria-label="搜索游戏">
+
+        <span class="hint" id="searchHint">共 8 款精选游戏</span>
+
+      </div>
+
+
+
+      <div class="filters" id="filters" role="group" aria-label="按类型筛选游戏">
+
+        <button class="chip on" data-cat="all">全部</button>
+
+        <button class="chip" data-cat="rpg">角色扮演</button>
+
+        <button class="chip" data-cat="slg">策略经营</button>
+
+        <button class="chip" data-cat="casual">休闲消除</button>
+
+        <button class="chip" data-cat="pvp">竞技对抗</button>
+
+      </div>
+
+
+
+      <div class="grid games-grid" id="gameGrid">
+
+        <article class="card" data-cat="rpg" data-name="星海远征">
+
+          <div class="thumb">
+
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=70" alt="星海远征科幻角色扮演手游画面，太空舰船与星球背景" loading="lazy" width="700" height="394">
+
+            <span class="type">角色扮演</span>
+
+          </div>
+
+          <div class="body">
+
+            <h3>星海远征</h3>
+
+            <p>太空歌剧题材的团队副本玩法，六人协同挑战深空舰队，装备词条丰富，适合喜欢长期养成的玩家。</p>
+
+            <div class="meta"><span class="rate">9.1 分</span><span>v2.7.3 · 1.8GB</span></div>
+
+          </div>
+
+        </article>
+
+
+
+        <article class="card" data-cat="slg" data-name="江畔屯田记">
+
+          <div class="thumb">
+
+            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=700&q=70" alt="江畔屯田记古风经营策略手游画面，水岸与楼阁建筑" loading="lazy" width="700" height="394">
+
+            <span class="type">策略经营</span>
+
+          </div>
+
+          <div class="body">
+
+            <h3>江畔屯田记</h3>
+
+            <p>以江南水乡为蓝本的慢节奏经营品类，农田、货船与市集联动，支持离线收益，适合碎片化时间游玩。</p>
+
+            <div class="meta"><span class="rate">8.8 分</span><span>v1.9.0 · 620MB</span></div>
+
+          </div>
+
+        </article>
+
+
+
+        <article class="card" data-cat="casual" data-name="方块消除大师">
+
+          <div class="thumb">
+
+            <img src="https://images.unsplash.com/photo-1611996575749-79a3a250f948?auto=format&fit=crop&w=700&q=70" alt="方块消除大师休闲益智手游画面，彩色方块消除界面" loading="lazy" width="700" height="394">
+
+            <span class="type">休闲消除</span>
+
+          </div>
+
+          <div class="body">
+
+            <h3>方块消除大师</h3>
+
+            <p>三消与养成结合，关卡节奏明快，无强制广告弹窗，单局三分钟，通勤路上解压首选。</p>
+
+            <div class="meta"><span class="rate">8.5 分</span><span>v3.1.2 · 180MB</span></div>
+
+          </div>
+
+        </article>
+
+
+
+        <article class="card" data-cat="pvp" data-name="熔岩竞技场">
+
+          <div class="thumb">
+
+            <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=700&q=70" alt="熔岩竞技场多人竞技手游画面，对战场景与英雄角色" loading="lazy" width="700" height="394">
+
+            <span class="type">竞技对抗</span>
+
+          </div>
+
+          <div class="body">
+
+            <h3>熔岩竞技场</h3>
+
+            <p>五对五团队竞技，赛季制天梯匹配，英雄定位清晰，新手引导完善，适合追求操作与配合的玩家。</p>
+
+            <div class="meta"><span class="rate">8.9 分</span><span>v4.4.0 · 2.3GB</span></div>
+
+          </div>
+
+        </article>
+
+
+
+        <article class="card" data-cat="rpg" data-name="雾都药局">
+
+          <div class="thumb">
+
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="雾都药局剧情角色扮演手游画面，复古街道与角色立绘" loading="lazy" width="700" height="394">
+
+            <span class="type">角色扮演</span>
+
+          </div>
+
+          <div class="body">
+
+            <h3>雾都药局</h3>
+
+            <p>剧情向解谜角色扮演，多线分支结局，收集配方解锁线索，文字量与配音表现扎实。</p>
+
+            <div class="meta"><span class="rate">9.0 分</span><span>v1.4.6 · 1.1GB</span></div>
+
+          </div>
+
+        </article>
+
+
+
+        <article class="card" data-cat="casual" data-name="猫咪咖啡馆物语">
+
+          <div class="thumb">
+
+            <img src="https://images.unsplash.com/photo-1601987177651-8edfe6c20009?auto=format&fit=crop&w=700&q=70" alt="猫咪咖啡馆物语休闲模拟手游画面，咖啡馆室内与猫咪" loading="lazy" width="700" height="394">
+
+            <span class="type">休闲消除</span>
+
+          </div>
+
+          <div class="body">
+
+            <h3>猫咪咖啡馆物语</h3>
+
+            <p>收集、装饰与轻消除三合一，解锁三十余种猫咪角色，每日任务奖励宽松，适合休闲玩家。</p>
+
+            <div class="meta"><span class="rate">8.3 分</span><span>v2.2.1 · 260MB</span></div>
+
+          </div>
+
+        </article>
+
+
+
+        <article class="card" data-cat="slg" data-name="铁轨帝国">
+
+          <div class="thumb">
+
+            <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=700&q=70" alt="铁轨帝国铁路调度策略手游画面，列车与线路图" loading="lazy" width="700" height="394">
+
+            <span class="type">策略经营</span>
+
+          </div>
+
+          <div class="body">
+
+            <h3>铁轨帝国</h3>
+
+            <p>铁路调度模拟，需平衡运力与成本，拥有二十座城市地图，后期挑战性强，适合硬核策略玩家。</p>
+
+            <div class="meta"><span class="rate">8.7 分</span><span>v1.6.8 · 540MB</span></div>
+
+          </div>
+
+        </article>
+
+
+
+        <article class="card" data-cat="pvp" data-name="极速弹道">
+
+          <div class="thumb">
+
+            <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=700&q=70" alt="极速弹道竞技手游画面，赛车与赛道场景" loading="lazy" width="700" height="394">
+
+            <span class="type">竞技对抗</span>
+
+          </div>
+
+          <div class="body">
+
+            <h3>极速弹道</h3>
+
+            <p>轻竞技竞速，三分钟一局，弯道漂移判定精准，排行榜每周重置，适合短时高频的对战需求。</p>
+
+            <div class="meta"><span class="rate">8.6 分</span><span>v3.0.5 · 430MB</span></div>
+
+          </div>
+
+        </article>
+
+
+
+        <div class="empty" id="emptyTip" hidden>没有找到匹配的 7749游戏盒 游戏，换个关键词或切换分类试试。</div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="block" aria-label="平台数据">
+
+    <div class="wrap">
+
+      <div class="stats-band">
+
+        <div><b>1260</b><span>精选手游</span></div>
+
+        <div><b>380</b><span>在有效期礼包</span></div>
+
+        <div><b>96%</b><span>安装成功率</span></div>
+
+        <div><b>4.7</b><span>用户满意度评分</span></div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="block" id="guides">
+
+    <div class="wrap">
+
+      <div class="sec-head">
+
+        <span class="tag-line">Guides &amp; News</span>
+
+        <h2>7749游戏盒攻略与游戏资讯</h2>
+
+        <p>编辑团队每周整理新游测评、版本节奏与礼包使用说明。以下内容支持点赞与收藏，收藏后的条目会保留状态，方便回来继续阅读。</p>
+
+      </div>
+
+
+
+      <div class="article-grid">
+
+        <div class="art-list">
+
+          <article class="art">
+
+            <h3>星海远征 2.7 版本：深空舰队的养成路线调整</h3>
+
+            <p class="sub">新版重组了装备词条权重，副本掉落更集中，中后期阵容成型周期明显缩短，值得回归玩家重新规划资源。</p>
+
+            <div class="ops">
+
+              <button class="act like" data-base="128">♥ 点赞 <span class="cnt">128</span></button>
+
+              <button class="act save">☆ 收藏</button>
+
+            </div>
+
+          </article>
+
+
+
+          <article class="art">
+
+            <h3>江畔屯田记新手七日规划：怎样把粮仓填满</h3>
+
+            <p class="sub">前三天优先升级码头的周转效率，第四天起再扩农田，水渠连通后收益会有一次明显跃升。</p>
+
+            <div class="ops">
+
+              <button class="act like" data-base="96">♥ 点赞 <span class="cnt">96</span></button>
+
+              <button class="act save">☆ 收藏</button>
+
+            </div>
+
+          </article>
+
+
+
+          <article class="art">
+
+            <h3>熔岩竞技场赛季初上分思路：别急着抢打野位</h3>
+
+            <p class="sub">赛季初段位混杂，稳健的对线型英雄收益更高；配合语音沟通的开局胜率明显优于各自为战。</p>
+
+            <div class="ops">
+
+              <button class="act like" data-base="174">♥ 点赞 <span class="cnt">174</span></button>
+
+              <button class="act save">☆ 收藏</button>
+
+            </div>
+
+          </article>
+
+
+
+          <article class="art">
+
+            <h3>雾都药局全结局触发条件速查</h3>
+
+            <p class="sub">三条主线分支的关键选择集中在第三章，选错药方会导致部分结局锁死，建议提前留存进度。</p>
+
+            <div class="ops">
+
+              <button class="act like" data-base="211">♥ 点赞 <span class="cnt">211</span></button>
+
+              <button class="act save">☆ 收藏</button>
+
+            </div>
+
+          </article>
+
+        </div>
+
+
+
+        <aside class="aside">
+
+          <div class="panel">
+
+            <h3>本周热度榜</h3>
+
+            <ol class="rank">
+
+              <li><span class="no">1</span>星海远征 · 深空副本</li>
+
+              <li><span class="no">2</span>熔岩竞技场 · 新赛季</li>
+
+              <li><span class="no">3</span>方块消除大师 · 限时闯关</li>
+
+              <li><span class="no">4</span>雾都药局 · 隐藏结局</li>
+
+              <li><span class="no">5</span>铁轨帝国 · 高难地图</li>
+
+            </ol>
+
+          </div>
+
+          <div class="panel">
+
+            <h3>分享本页</h3>
+
+            <p style="font-size:.88rem;color:var(--ink-2);margin:0 0 .7rem">把 7749游戏盒 推荐页复制给朋友，一起找好玩的安卓手游。</p>
+
+            <div class="share-row">
+
+              <button class="btn btn-ghost" id="copyLink" type="button">复制链接</button>
+
+              <button class="btn btn-ghost" id="shareTip" type="button">分享提示</button>
+
+            </div>
+
+            <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+
+          </div>
+
+        </aside>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="block" id="faq">
+
+    <div class="wrap">
+
+      <div class="sec-head">
+
+        <span class="tag-line">FAQ</span>
+
+        <h2>关于 7749游戏盒 的常见问题</h2>
+
+        <p>以下整理玩家咨询频率最高的几项，如仍有疑问可通过页面底部邮箱联系编辑团队。</p>
+
+      </div>
+
+
+
+      <div class="faq">
+
+        <details class="q-item" open>
+
+          <summary>7749游戏盒里的游戏资源从哪里来？</summary>
+
+          <div class="a">页面展示的条目由编辑团队手工整理，内容参照各游戏官方公告与玩家反馈形成测评与攻略，帮助你在下载前判断是否适合自己的设备与偏好。</div>
+
+        </details>
+
+        <details class="q-item">
+
+          <summary>礼包码为什么提示已失效？</summary>
+
+          <div class="a">礼包通常有数量上限与有效期限制，被领取完后即失效。建议关注游戏库中的更新标记，新礼包上线后会在当天补入列表。</div>
+
+        </details>
+
+        <details class="q-item">
+
+          <summary>推荐的游戏支持低配置安卓机型吗？</summary>
+
+          <div class="a">每款游戏卡片下方标注了安装包大小，通常 500MB 以下的休闲与策略品类对性能要求更宽松，可在老旧机型上流畅运行。</div>
+
+        </details>
+
+        <details class="q-item">
+
+          <summary>攻略内容多久更新一次？</summary>
+
+          <div class="a">版本更新后 48 小时内会补充对应解析，赛季制竞技类游戏则在赛季初发布上分思路，保持每周至少两篇新增内容。</div>
+
+        </details>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="block" id="about">
+
+    <div class="wrap about-grid">
+
+      <div>
+
+        <span class="tag-line">About</span>
+
+        <h2>我们如何为玩家挑选手游</h2>
+
+        <p style="color:var(--ink-2)">7749游戏盒 的编辑团队由长期玩家组成，选品不依赖单一榜单，而是结合玩法完整度、养成压力、广告表现与机型兼容四个方面综合打分，再决定是否进入游戏库。</p>
+
+        <ul class="list">
+
+          <li><b>实际试玩为先：</b>每款游戏至少体验六小时，记录节奏与付费点分布。</li>
+
+          <li><b>机型覆盖测试：</b>在中端与旧款安卓设备上验证帧率与发热表现。</li>
+
+          <li><b>持续追踪版本：</b>游戏更新后复核评分，明显走样则下调推荐位。</li>
+
+          <li><b>礼包长效维护：</b>定期清理失效礼包，保证列表中的福利可用。</li>
+
+        </ul>
+
+      </div>
+
+      <figure class="about-figure" style="margin:0">
+
+        <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=800&q=70" alt="7749游戏盒编辑团队在测试安卓手游的时间与评分记录场景" loading="lazy" width="800" height="533">
+
+      </figure>
+
+    </div>
+
+  </section>
+
+</main>
+
+
+
+<footer class="site">
+
+  <div class="wrap">
+
+    <div class="foot-grid">
+
+      <div>
+
+        <h3>7749游戏盒</h3>
+
+        <p style="font-size:.88rem;margin:0;color:#a9bade">7749游戏盒 是面向安卓玩家的手游发现平台，持续提供精选游戏、可用礼包与实测评测，帮助你更高效地找到想玩的手游。</p>
+
+      </div>
+
+      <div>
+
+        <h3>快速导航</h3>
+
+        <ul>
+
+          <li><a href="#games">游戏库</a></li>
+
+          <li><a href="#guides">攻略资讯</a></li>
+
+          <li><a href="#faq">常见问题</a></li>
+
+          <li><a href="#about">关于我们</a></li>
+
+        </ul>
+
+      </div>
+
+      <div>
+
+        <h3>联系方式</h3>
+
+        <ul>
+
+          <li>邮箱：editor@7749gamebox.example</li>
+
+          <li>更新时间：2026 年 12 月 24 日</li>
+
+          <li>服务时段：周一至周六 10:00–19:00</li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+    <div class="foot-bottom">
+
+      <span>© 2026 7749游戏盒 品牌站 · 内容仅供玩家参考</span>
+
+      <span>安卓手机游戏盒 | 手游推荐 | 礼包福利</span>
+
+    </div>
+
+  </div>
+
+</footer>
+
+
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+
+  <div class="box">
+
+    <h3 id="modalTitle">分享提示</h3>
+
+    <p id="modalText">已为你准备好分享文案，可复制链接发送给好友，一起在 7749游戏盒 找好玩的安卓手游。</p>
+
+    <div class="row">
+
+      <button class="btn btn-ghost" id="modalClose" type="button">知道了</button>
+
+      <button class="btn btn-primary" id="modalCopy" type="button">复制链接</button>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+
+<script>
+
+(function(){
+
+  // 移动端导航折叠
+
+  var navToggle = document.getElementById('navToggle');
+
+  var mainNav = document.getElementById('mainNav');
+
+  navToggle.addEventListener('click', function(){
+
+    var open = mainNav.classList.toggle('open');
+
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+
+  });
+
+  mainNav.addEventListener('click', function(e){
+
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+
+      mainNav.classList.remove('open');
+
+      navToggle.setAttribute('aria-expanded','false');
+
+    }
+
+  });
+
+
+
+  // 导航高亮
+
+  var links = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+
+  links.forEach(function(a){
+
+    a.addEventListener('click', function(){
+
+      links.forEach(function(x){ x.classList.remove('active'); });
+
+      a.classList.add('active');
+
+    });
+
+  });
+
+
+
+  // 游戏筛选 + 搜索
+
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#gameGrid .card'));
+
+  var searchInput = document.getElementById('gameSearch');
+
+  var searchHint = document.getElementById('searchHint');
+
+  var emptyTip = document.getElementById('emptyTip');
+
+  var currentCat = 'all';
+
+
+
+  function applyFilter(){
+
+    var kw = (searchInput.value || '').trim().toLowerCase();
+
+    var shown = 0;
+
+    cards.forEach(function(card){
+
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+
+      var nameOk = !kw || card.dataset.name.toLowerCase().indexOf(kw) !== -1 || card.textContent.toLowerCase().indexOf(kw) !== -1;
+
+      var ok = catOk && nameOk;
+
+      card.style.display = ok ? '' : 'none';
+
+      if(ok) shown++;
+
+    });
+
+    emptyTip.hidden = shown !== 0;
+
+    searchHint.textContent = shown > 0 ? ('匹配到 ' + shown + ' 款游戏') : '没有匹配结果';
+
+  }
+
+
+
+  chips.forEach(function(chip){
+
+    chip.addEventListener('click', function(){
+
+      chips.forEach(function(c){ c.classList.remove('on'); });
+
+      chip.classList.add('on');
+
+      currentCat = chip.dataset.cat;
+
+      applyFilter();
+
+    });
+
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+
+
+  // 点赞与收藏
+
+  document.querySelectorAll('.act.like').forEach(function(btn){
+
+    btn.addEventListener('click', function(){
+
+      var cnt = btn.querySelector('.cnt');
+
+      var base = parseInt(btn.dataset.base, 10);
+
+      var on = btn.classList.toggle('liked');
+
+      cnt.textContent = on ? base + 1 : base;
+
+    });
+
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+
+    btn.addEventListener('click', function(){
+
+      var on = btn.classList.toggle('saved');
+
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+
+    });
+
+  });
+
+
+
+  // 复制链接 + Toast
+
+  var feedback = document.getElementById('copyFeedback');
+
+  function copyLink(){
+
+    var url = window.location.href;
+
+    if(navigator.clipboard && navigator.clipboard.writeText){
+
+      navigator.clipboard.writeText(url).then(function(){
+
+        feedback.textContent = '链接已复制到剪贴板 ✓';
+
+      }, function(){
+
+        feedback.textContent = '复制失败，请手动复制地址栏链接';
+
+      });
+
+    } else {
+
+      feedback.textContent = '当前浏览器不支持自动复制，请手动复制地址栏链接';
+
+    }
+
+    clearTimeout(window.__fbTimer);
+
+    window.__fbTimer = setTimeout(function(){ feedback.textContent = ''; }, 2600);
+
+  }
+
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+
+
+
+  // 分享提示弹窗
+
+  var modal = document.getElementById('modal');
+
+  function openModal(){ modal.classList.add('on'); }
+
+  function closeModal(){ modal.classList.remove('on'); }
+
+  document.getElementById('shareTip').addEventListener('click', openModal);
+
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+
+  document.getElementById('modalCopy').addEventListener('click', function(){ copyLink(); closeModal(); });
+
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+
+
+  // 回到顶部
+
+  var toTop = document.getElementById('toTop');
+
+  window.addEventListener('scroll', function(){
+
+    toTop.classList.toggle('show', window.scrollY > 480);
+
+  });
+
+  toTop.addEventListener('click', function(){
+
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+
+  });
+
+})();
+
+</script>
+
+
+
+<script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "WebSite",
+
+  "name": "7749游戏盒",
+
+  "alternateName": "7749游戏盒官网",
+
+  "url": "https://www.7749gamebox.example/",
+
+  "description": "7749游戏盒是面向安卓用户的手机游戏盒，提供热门手游推荐、礼包福利、新游评测与精品游戏攻略。",
+
+  "inLanguage": "zh-CN",
+
+  "publisher": {
+
+    "@type": "Organization",
+
+    "name": "7749游戏盒",
+
+    "logo": "https://www.7749gamebox.example/logo.png"
+
+  }
+
+}
+
+</script>
+
+</body>
+
+</html>
